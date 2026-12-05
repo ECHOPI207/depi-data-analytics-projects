@@ -3,7 +3,7 @@
 Two applied data-analytics projects from the DEPI Data Analytics programme
 (Google Data Analyst track), by Mohamed Mostafa.
 
-## 1. HR Attrition — Employee Turnover & Retention (`hr-attrition/`)
+## 1. HR Attrition — Employee Turnover & Retention (`hr-attrition/`) · DEPI, 2025
 
 Attrition analysis over 1,470 employees. Headline: 16.12% overall attrition
 (237 leavers); overtime is the strongest driver (30.5% vs 10.4%); Sales is the
@@ -17,7 +17,7 @@ effect (r ≈ −0.01).
   the case study.
 - Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/HR_Attrition_Case_Study.pdf
 
-## 2. Nova Commerce — Café Performance & Marketing ROI (`nova-commerce/`)
+## 2. Nova Commerce — Café Performance & Marketing ROI (`nova-commerce/`) · DEPI, 2025
 
 Marketing ROI analysis over 2,000 campaign records (6 campaigns, 4 channels):
 14.78M spend → 38.46M revenue, ROAS 2.60. Shop Smart leads (ROAS 2.71,
@@ -30,7 +30,7 @@ by channel, campaign, demographic segment and month.
 - `make_charts.py` — generates the SVG charts used in the case study.
 - Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Nova_Commerce_Case_Study.pdf
 
-## 3. Customer Churn Analysis (`customer-churn/`)
+## 3. Customer Churn Analysis (`customer-churn/`) · 2024
 
 Churn-driver analysis on the public IBM Telco Customer Churn dataset
 (7,032 customers analysed; overall churn 26.6%). Month-to-month contracts
@@ -42,7 +42,7 @@ logistic-regression benchmark reaches AUC 0.841.
   (requires pandas + scikit-learn). Data in `data/`, tables in `results/`.
 - Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Churn_Case_Study.pdf
 
-## 4. Data Professional Survey (`data-professional-survey/`)
+## 4. Data Professional Survey (`data-professional-survey/`) · 2024
 
 Analysis of a public survey of 630 data professionals (Alex The Analyst,
 2022): Data Scientists average $91.1k (band midpoints) vs Data Analysts
