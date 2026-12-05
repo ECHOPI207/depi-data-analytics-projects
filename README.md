@@ -30,6 +30,30 @@ by channel, campaign, demographic segment and month.
 - `make_charts.py` — generates the SVG charts used in the case study.
 - Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Nova_Commerce_Case_Study.pdf
 
+## 3. Customer Churn Analysis (`customer-churn/`)
+
+Churn-driver analysis on the public IBM Telco Customer Churn dataset
+(7,032 customers analysed; overall churn 26.6%). Month-to-month contracts
+churn at 42.7% vs 2.8% for two-year contracts; 53.3% of customers leave
+within six months; churned customers hold 30.5% of monthly revenue. A
+logistic-regression benchmark reaches AUC 0.841.
+
+- `analysis.py` — segment churn rates, revenue at risk and the model
+  (requires pandas + scikit-learn). Data in `data/`, tables in `results/`.
+- Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Churn_Case_Study.pdf
+
+## 4. Data Professional Survey (`data-professional-survey/`)
+
+Analysis of a public survey of 630 data professionals (Alex The Analyst,
+2022): Data Scientists average $91.1k (band midpoints) vs Data Analysts
+$55.5k; US respondents $79.1k vs India $29.9k; Python is the favourite
+language of 66.8%; salary is the lowest-rated happiness dimension (4.27/10)
+and the top reason to change jobs (47.1%).
+
+- `analysis.py` — cleaning (role/language/country consolidation, salary-band
+  midpoints) and all segment tables (requires pandas + openpyxl).
+- Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Survey_Case_Study.pdf
+
 ## Provenance note
 
 The original DEPI deliverables included Python cleaning/EDA scripts and Power

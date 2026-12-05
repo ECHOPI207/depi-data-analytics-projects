@@ -1,0 +1,46 @@
+,0
+cat__Contract_Two year,-0.7148668943308584
+cat__Contract_Month-to-month,0.6947653096530902
+cat__InternetService_Fiber optic,0.632877987377743
+cat__InternetService_DSL,-0.4901605520749692
+cat__StreamingTV_Yes,0.2692501895965992
+cat__OnlineSecurity_No,0.2543350335082869
+cat__TechSupport_No,0.24597808285368164
+cat__StreamingMovies_Yes,0.2441409720030997
+cat__PaymentMethod_Electronic check,0.2159350259394332
+remainder__SeniorCitizen,0.21097707556201242
+cat__MultipleLines_No,-0.20950884799782699
+cat__PaperlessBilling_No,-0.18408517279433012
+cat__StreamingMovies_No internet service,-0.1706396389412338
+cat__DeviceProtection_No internet service,-0.1706396389412338
+cat__TechSupport_No internet service,-0.1706396389412338
+cat__StreamingTV_No internet service,-0.1706396389412338
+cat__InternetService_No,-0.1706396389412338
+cat__OnlineSecurity_No internet service,-0.1706396389412338
+cat__OnlineBackup_No internet service,-0.1706396389412338
+cat__PaperlessBilling_Yes,0.15616296906465973
+cat__OnlineBackup_No,0.15380779164969285
+cat__MultipleLines_Yes,0.14323549292632207
+cat__Dependents_Yes,-0.1298369352897457
+cat__StreamingTV_No,-0.12653275438854936
+cat__OnlineSecurity_Yes,-0.11161759839476784
+cat__TechSupport_Yes,-0.10326064755676267
+cat__Dependents_No,0.1019147314339773
+cat__StreamingMovies_No,-0.10142353676867666
+cat__DeviceProtection_Yes,0.09628556764180861
+cat__PaymentMethod_Bank transfer (automatic),-0.0943313646808991
+cat__PaymentMethod_Credit card (automatic),-0.09397386207780643
+cat__PhoneService_Yes,-0.06627335519247418
+remainder__tenure,-0.05625799154065333
+cat__PaymentMethod_Mailed check,-0.05555200303275119
+cat__DeviceProtection_No,0.046431867548829026
+cat__MultipleLines_No phone service,0.03835115138487234
+cat__PhoneService_No,0.03835115138487234
+cat__gender_Male,-0.031825860161569124
+cat__Partner_No,-0.030680971906329017
+remainder__MonthlyCharges,-0.014594142352650278
+cat__OnlineBackup_Yes,-0.01109035645166654
+cat__Contract_One year,-0.007820619003046743
+cat__gender_Female,0.0039036563842623417
+cat__Partner_Yes,0.002758768127067638
+remainder__TotalCharges,0.0002962071715827466
