@@ -1,0 +1,45 @@
+# DEPI Data Analytics Projects
+
+Two applied data-analytics projects from the DEPI Data Analytics programme
+(Google Data Analyst track), by Mohamed Mostafa.
+
+## 1. HR Attrition — Employee Turnover & Retention (`hr-attrition/`)
+
+Attrition analysis over 1,470 employees. Headline: 16.12% overall attrition
+(237 leavers); overtime is the strongest driver (30.5% vs 10.4%); Sales is the
+highest-risk department (20.6%); risk concentrates in the first year since
+promotion (37.9%) and with a new manager (27.3%); distance from home has no
+effect (r ≈ −0.01).
+
+- `analysis.py` — recomputes every published figure from the 22 CSV report
+  outputs in `findings/` (standard library only).
+- `make_drivers_chart.py`, `make_charts.py` — generate the SVG charts used in
+  the case study.
+- Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/HR_Attrition_Case_Study.pdf
+
+## 2. Nova Commerce — Café Performance & Marketing ROI (`nova-commerce/`)
+
+Marketing ROI analysis over 2,000 campaign records (6 campaigns, 4 channels):
+14.78M spend → 38.46M revenue, ROAS 2.60. Shop Smart leads (ROAS 2.71,
+conversion 53.9%); Paid Ads buys the cheapest conversions (CPA 0.38 vs Email
+0.45). Metrics follow the project brief: CTR, conversion rate, CPC, CPA, ROAS
+by channel, campaign, demographic segment and month.
+
+- `analysis.py` — computes all metrics from `data/Nova_Sheet.xlsx` and writes
+  the segment tables to `results/` (requires pandas + openpyxl).
+- `make_charts.py` — generates the SVG charts used in the case study.
+- Case study: https://echopi207.github.io/biomedical-informatics-portfolio/assets/pdf/Nova_Commerce_Case_Study.pdf
+
+## Provenance note
+
+The original DEPI deliverables included Python cleaning/EDA scripts and Power
+BI dashboards. The Drive copies of those files were corrupted at upload
+(verified December 2025: Google Drive's own preview rejects them), so the
+analysis code in this repository was reconstructed on 2026-12-05/06 from the
+surviving evidence — the HR project's 22 intact CSV outputs and the Nova
+project's native Google Sheet dataset. Every figure published in the case
+studies is recomputed by the scripts here. Both datasets are programme
+analysis datasets; findings demonstrate method and relative ranking, as
+documented in each case study's limitations section.
+
+Portfolio: https://echopi207.github.io/biomedical-informatics-portfolio/data-analyst.html

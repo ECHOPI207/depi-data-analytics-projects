@@ -1,0 +1,13 @@
+Department,Gender,count
+Human Resources,Female,33
+Human Resources,Male,24
+Human Resources,Non-Binary,5
+Human Resources,Prefer Not To Say,1
+Sales,Female,204
+Sales,Male,204
+Sales,Non-Binary,35
+Sales,Prefer Not To Say,3
+Technology,Female,438
+Technology,Male,423
+Technology,Non-Binary,84
+Technology,Prefer Not To Say,16
