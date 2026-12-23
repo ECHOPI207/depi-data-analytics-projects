@@ -56,14 +56,20 @@ and the top reason to change jobs (47.1%).
 
 ## Provenance note
 
-The original DEPI deliverables included Python cleaning/EDA scripts and Power
-BI dashboards. The Drive copies of those files were corrupted at upload
-(verified December 2025: Google Drive's own preview rejects them), so the
-analysis code in this repository was reconstructed on 2026-12-05/06 from the
-surviving evidence — the HR project's 22 intact CSV outputs and the Nova
-project's native Google Sheet dataset. Every figure published in the case
-studies is recomputed by the scripts here. Both datasets are programme
-analysis datasets; findings demonstrate method and relative ranking, as
-documented in each case study's limitations section.
+The analysis code in this repository was reconstructed on 2026-12-05/06, after the
+Drive copies of the original files would not open. Intact copies turned out to
+exist all along, and they are now in `hr-attrition/original-deliverables/`: the
+cleaning and EDA scripts and the Power BI file, which opens (the archive passes
+`zipfile.testzip()` and carries `DataModel` and `Report/Layout`). So the earlier
+wording here, that the originals were lost and the code had to be rebuilt from
+the 22 CSV outputs alone, was wrong, and the reconstruction can now be read
+against the originals instead.
+
+`hr-attrition/data/Employee.csv` is the raw employee table, 1,470 rows. The
+`findings/` CSVs hold it only in aggregate, so until now nothing upstream of
+those aggregates could be checked here.
+
+Both datasets are programme analysis datasets; findings demonstrate method and
+relative ranking, as documented in each case study's limitations section.
 
 Portfolio: https://echopi207.github.io/biomedical-informatics-portfolio/data-analyst.html
