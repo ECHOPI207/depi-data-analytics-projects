@@ -47,8 +47,21 @@ logistic-regression benchmark reaches AUC 0.841.
 Analysis of a public survey of 630 data professionals (Alex The Analyst,
 2022): Data Scientists average $91.1k (band midpoints) vs Data Analysts
 $55.5k; US respondents $79.1k vs India $29.9k; Python is the favourite
-language of 66.8%; salary is the lowest-rated happiness dimension (4.27/10)
-and the top reason to change jobs (47.1%).
+language of 66.7% (420 of 630); salary is the lowest-rated happiness dimension
+(4.27/10) and the top reason to change jobs (47.1%).
+
+**Corrected language counts.** Q5 is a radio list with a free-text "Other:..."
+escape, and the cleaning function matched substrings. The letter "r" sits inside
+the word "Other", so every free-text answer was counted as R: it read R as 201
+respondents, 31.9%, and dropped SQL and JavaScript to zero. Matching the answers
+exactly gives Python 420 (66.7%), R 101 (16.0%), Other 52 (8.3%), SQL 43 (6.8%),
+C/C++ 7, JavaScript 6, Java 1. R is the second choice at 16%, not a third of the
+field, and the published case study still carries the old figures and the reading
+built on them, so it needs the same correction.
+
+SQL's 43 counts only answers that say nothing but SQL. Several of the 52 in Other
+mention it in a sentence ("Excel/SQL", "mostly work in SQL and its variants?"),
+so 43 is a floor; they are left in Other rather than read for intent.
 
 - `analysis.py` — cleaning (role/language/country consolidation, salary-band
   midpoints) and all segment tables (requires pandas + openpyxl).

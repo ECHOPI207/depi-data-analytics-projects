@@ -27,12 +27,27 @@ def clean_role(x):
             return k
     return "Other"
 
+# Q5 is a radio list with a free-text "Other:..." escape. Substring matching cannot
+# be used on it: "r" is inside "Other", so every single free-text answer was counted
+# as R, and "JavaScript" contains both "Java" and "r". The answer is normalised and
+# matched exactly instead.
+LANGUAGES = {"python": "Python", "r": "R", "sql": "SQL", "javascript": "JavaScript",
+             "java": "Java", "c/c++": "C/C++", "c": "C/C++", "c++": "C/C++"}
+
+
 def clean_lang(x):
-    x = str(x)
-    for k in ["Python", "R", "SQL", "JavaScript", "Java", "C/C++", "Other"]:
-        if k.lower() in x.lower():
-            return k
-    return "Other"
+    """Map one Q5 answer to a language, or to Other.
+
+    The "Other:" prefix is stripped and what follows is matched exactly, so a
+    free-text answer only counts as a language when that is all it says. Several
+    of the answers left in Other do mention SQL in a sentence ("Excel/SQL",
+    "mostly work in SQL and its variants?"), so the SQL count is a floor rather
+    than a point estimate; they are left in Other rather than read for intent.
+    """
+    text = str(x).strip()
+    if text.lower().startswith("other:"):
+        text = text.split(":", 1)[1].strip()
+    return LANGUAGES.get(text.lower().strip().rstrip("."), "Other")
 
 def clean_country(x):
     x = str(x)
